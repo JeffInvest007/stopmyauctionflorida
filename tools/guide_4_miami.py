@@ -40,7 +40,7 @@ PAGE = dict(
 </div>
 
 <h2>What is different about South Florida</h2>
-<p>I have bought houses across the state, and these two counties have their own personality when it comes to auctions.</p>
+<p>We look at houses all over Florida, and these two counties have their own personality when it comes to auctions.</p>
 <p><strong>The equity is real.</strong> A house in Liberty City, North Miami, Opa-locka, or Lauderdale Lakes that was bought for sixty thousand dollars twenty five years ago might be worth six or seven times that today. Which means a tax deed sale over a fifteen thousand dollar bill, or a foreclosure over a small second mortgage, can wipe out several hundred thousand dollars of a family's wealth in one morning. The stakes here are higher than almost anywhere in Florida.</p>
 <p><strong>The bills went up fast.</strong> Insurance, taxes, and association dues have climbed hard in the last few years, and a lot of homeowners on fixed incomes in Hialeah, Miramar, Pembroke Pines, and Hollywood fell behind through no fault of their own. If that is you, you are not a bad homeowner. You are a homeowner in a county that got expensive.</p>
 <p><strong>A lot of these are family homes.</strong> Many of the notices I see are addressed to someone who has passed. The house in Little Haiti or Miami Gardens or Pompano was Mom's, or Grandma's, and the family is trying to figure out who has the right to do anything. I built a company around that exact situation; it is what Probate Assets Elite means. Read the <a href="inherited-house-foreclosure-florida.html">inherited-house guide</a> if that is your family.</p>

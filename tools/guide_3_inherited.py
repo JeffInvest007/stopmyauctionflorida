@@ -9,7 +9,7 @@ PAGE = dict(
   h1_plain="Inherited a house that is in foreclosure or behind on taxes? Here is the way through",
   h1='Inherited a House That Is in Foreclosure or Behind on Taxes? <span class="accent">Here Is the Way Through.</span>',
   eyebrow="Probate and inherited property",
-  lede="Losing a parent is heavy enough. Then the mail starts: a lender's attorney, the tax collector, the clerk, all writing to someone who is no longer here. If you are the one holding those envelopes, this page is for you. Probate is where my company started, and this is the road I walk with families every week.",
+  lede="Losing a parent is heavy enough. Then the mail starts: a lender's attorney, the tax collector, the clerk, all writing to someone who is no longer here. If you are the one holding those envelopes, this page is for you. Probate is where my company started, and helping families through it is what we are here for.",
   promise_lead="Estate still open? That does not stop the clock.",
   promise="A foreclosure or tax deed sale does not wait for probate. But with the right paperwork the heirs can still sell before the sale, pay off what is owed, and keep the equity in the family.",
   sms="Hi%20Coach%20Jeff%2C%20I%20inherited%20a%20house%20that%20has%20a%20sale%20date%20coming.",
@@ -45,17 +45,17 @@ PAGE = dict(
   <li><strong>The house was the parent's homestead.</strong> In Florida, homestead property usually passes directly to the spouse or heirs outside the probate estate. The heirs can sell it, but title companies typically want a court order confirming who the heirs are. That order can often be obtained quickly.</li>
   <li><strong>No probate has been opened.</strong> Then one usually has to be, but it does not have to be the long kind. Smaller estates, and estates where the death was more than two years ago, may qualify for summary administration, which is faster and cheaper. As of July 1, 2026, Florida raised the summary administration limit from $75,000 to $150,000, so more estates qualify now than did a year ago.</li>
 </ul>
-<p>I am not an attorney, and every estate is different. What I can tell you is that we have closed on inherited houses in every one of these situations, and that a good probate attorney can move fast when there is a sale date and a buyer with cash waiting at the table. We work with attorneys who do exactly that, and we are glad to work with yours.</p>
+<p>I am not an attorney, and every estate is different. What I can tell you is that a sale date does not mean you are out of options, and that a good probate attorney can move fast when there is a deadline and a buyer with cash waiting at the table. If you already have an attorney, we are glad to work with yours. If you do not, we will help you find one.</p>
 
 <div class="keyfacts">
   <div class="keyfact"><b>Before the sale</b><span>the only deadline that matters, whether or not the estate is open</span></div>
   <div class="keyfact"><b>Every heir</b><span>signs, or the personal representative signs for the estate</span></div>
-  <div class="keyfact"><b>$0</b><span>in fees from us, ever, including when we bring in the attorney</span></div>
+  <div class="keyfact"><b>$0</b><span>in fees from us, ever. A probate attorney's fee is separate</span></div>
 </div>
 
 <h2>What the sale actually looks like for a family</h2>
 <ol>
-  <li><strong>We figure out who can sign.</strong> One conversation about the will, the heirs, and whether a probate case exists. If the estate needs a filing, we get an attorney moving that week.</li>
+  <li><strong>We figure out who can sign.</strong> One conversation about the will, the heirs, and whether a probate case exists. If the estate needs a court filing, we help you find a probate attorney to get it started.</li>
   <li><strong>You get a written cash offer.</strong> As is. Nobody has to clean out the house, fix the roof, or agree on paint colors. Personal belongings can stay until closing or after, by agreement.</li>
   <li><strong>The lender's attorney or the tax collector gives us the payoff.</strong> That is the exact amount that has to be paid to stop the sale.</li>
   <li><strong>The title company closes it.</strong> The payoff is made from the purchase price. The sale is canceled. What is left goes to the estate or to the heirs, split the way the will or Florida law says.</li>
@@ -77,7 +77,7 @@ PAGE = dict(
   <li><b>Find the sale date.</b> It is on the notice, and it is on the clerk's foreclosure or tax deed website under the owner's name. Do not guess.</li>
   <li><b>Gather the paperwork you have.</b> Death certificate, will, the deed if you can find it, and every envelope from the lender or the county. Photos are fine.</li>
   <li><b>Do not sign anything yet.</b> Not a quitclaim, not a "consultation agreement," not a listing. Get the facts first.</li>
-  <li><b>Call or text (786) 920-7419.</b> Tell me the address and the date. I will tell you what the estate needs and connect you with a probate attorney if you need one.</li>
+  <li><b>Call or text (786) 920-7419.</b> Tell me the address and the date. I will tell you what the estate needs and help you find a probate attorney if you need one.</li>
 </ol>
 <p>If the problem is a mortgage sale, the timeline is short and you should read <a href="sell-before-foreclosure-auction-florida.html">selling before the foreclosure auction</a>. If it is unpaid taxes, read <a href="tax-deed-sale-florida.html">behind on property taxes in Florida</a>. And for Miami-Dade and Broward families, <a href="miami-dade-broward-foreclosure-help.html">here is where the local sales happen and how to look up the property</a>.</p>
 """,
@@ -85,7 +85,7 @@ PAGE = dict(
     ("Can the bank really foreclose while the estate is still in probate?",
      "Yes. The death of the borrower does not stop a foreclosure. The lender names the estate and the heirs in the lawsuit, and the case proceeds to a judgment and a sale date. The same is true of a tax deed sale, which does not go through the court at all."),
     ("We never opened probate. Is it too late?",
-     "Usually not, but it has to happen quickly. Many inherited-house sales close after a summary administration or an order determining homestead, both of which can move fast when there is a buyer and a deadline. We will connect you with a probate attorney who handles exactly this."),
+     "Usually not, but it has to happen quickly. Many inherited-house sales close after a summary administration or an order determining homestead, both of which can move fast when there is a buyer and a deadline. We can help you find a probate attorney who handles this."),
     ("Who gets the money from the sale?",
      "The estate or the heirs, according to the will or Florida law when there is no will. The title company pays the lender or the tax collector first, then standard closing costs, and distributes the balance as the estate paperwork directs."),
     ("There is a reverse mortgage. What are our options?",

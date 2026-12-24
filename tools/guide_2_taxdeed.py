@@ -53,7 +53,7 @@ PAGE = dict(
 
 <h2>Two ways out, and how to choose between them</h2>
 <h3>Redeem it yourself</h3>
-<p>If you can put your hands on the full redemption amount, do it. Call the tax collector, get the exact figure good through a specific date, and pay it. Keep your house. I say this to people every week, and I mean it. If a family member can lend it, if a refinance can close in time, if there is savings, use it. You do not need me for that.</p>
+<p>If you can put your hands on the full redemption amount, do it. Call the tax collector, get the exact figure good through a specific date, and pay it. Keep your house. I mean that. If a family member can lend it, if a refinance can close in time, if there is savings, use it. You do not need me for that.</p>
 <h3>Sell before the sale and pay the taxes at closing</h3>
 <p>If the redemption amount is more than you can raise, or the house has other problems you do not want to carry, the second road is a cash sale that closes before the auction. The tax debt gets paid at the closing table out of the purchase price. The clerk cancels the sale. The equity above the taxes and standard closing costs is wired to you. You walk away with money instead of a memory.</p>
 <p>That is what we do. We buy the house as is, we pay every certificate at closing, and the title company handles the tax collector and the clerk. Closings in about 14 days are realistic when there is time on the clock.</p>
@@ -85,7 +85,7 @@ PAGE = dict(
     ("Do you charge me anything to pay the taxes?",
      "No. The taxes are paid at closing out of the purchase price, not out of your pocket, and we never charge fees or commissions. If there is not enough equity to cover the taxes and leave you something, we will tell you that plainly."),
     ("What if the house was my parent's and it is still in their name?",
-     "Very common with tax deed cases. The sale can still be stopped and the house can still be sold, but the estate has to be handled properly, sometimes through a short probate. We coordinate with a probate attorney so it closes on time. See our inherited-property guide."),
+     "Very common with tax deed cases. The sale can still be stopped and the house can still be sold, but the estate has to be handled properly, sometimes through a short probate. We coordinate with your probate attorney so it closes on time. See our inherited-property guide."),
     ("Is there a mortgage on the property? Does that matter?",
      "If there is, the lender gets paid at closing too, and many lenders will pay delinquent taxes themselves to protect their loan. Tell us about any mortgage up front and we will build it into the numbers."),
     ("What happens if the sale goes through and I did nothing?",
