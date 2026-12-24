@@ -9,7 +9,7 @@ PAGE = dict(
   h1_plain="Facing a foreclosure or tax deed sale in Miami-Dade or Broward? I am ten minutes away",
   h1='Facing a Foreclosure or Tax Deed Sale in Miami-Dade or Broward? <span class="accent">I Am Ten Minutes Away.</span>',
   eyebrow="South Florida, where I live and work",
-  lede="From Homestead to Deerfield Beach, the sale dates are set by two clerks' offices and run on two websites. I drive these streets, I know the title companies, and I have sat at a lot of kitchen tables in Miami Gardens, Hialeah, Lauderhill, and Hollywood with a notice from the clerk in the middle of the table. Here is how it works here, and how to reach me.",
+  lede="From Homestead to Deerfield Beach, the sale dates are set by two clerks' offices and run on two websites. I drive these streets, I know the title companies, and I look at houses in Miami Gardens, Hialeah, Lauderhill, Hollywood, and the cities around them. Here is how it works here, and how to reach me.",
   promise_lead="A local buyer, not a call center.",
   promise="When you call (786) 920-7419 you get me, Coach Jeff, in Miami. I can see the house this week, make a written cash offer, and close at a South Florida title company before your sale date.",
   sms="Hi%20Coach%20Jeff%2C%20I%20am%20in%20South%20Florida%20and%20have%20a%20sale%20date%20coming.",
