@@ -641,14 +641,17 @@ document.body.appendChild(b);setTimeout(function(){b.remove();},7000);});}}catch
   .guides .wrap{padding-top:72px;padding-bottom:76px}
   .guide-cards{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
   .guide-cards.four{grid-template-columns:repeat(4,1fr)}
+  .guide-cards.five{grid-template-columns:repeat(6,1fr)}
+  .guide-cards.five>*{grid-column:span 2}
+  .guide-cards.five>*:nth-child(n+4){grid-column:span 3}
   .guide-card{background:var(--paper);border:1px solid var(--line);border-radius:var(--radius);padding:28px 26px;box-shadow:var(--shadow-sm);display:flex;flex-direction:column;transition:transform .2s ease,box-shadow .2s ease,border-color .2s ease}
   .guide-card:hover{transform:translateY(-6px);box-shadow:0 22px 46px rgba(18,63,56,.18);border-color:var(--gold)}
   .guide-card .tag{font-size:.72rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--terra)}
   .guide-card h3{font-size:1.22rem;color:var(--green);margin:8px 0 10px}
   .guide-card p{font-size:.96rem;color:var(--muted);flex:1}
   .guide-card .more{margin-top:16px;font-weight:700;color:var(--terra);display:inline-flex;align-items:center;gap:8px}
-  @media(max-width:1000px){.guide-cards,.guide-cards.four{grid-template-columns:1fr 1fr}}
-  @media(max-width:560px){.guide-cards,.guide-cards.four{grid-template-columns:1fr}}
+  @media(max-width:1000px){.guide-cards,.guide-cards.four,.guide-cards.five{grid-template-columns:1fr 1fr}.guide-cards.five>*,.guide-cards.five>*:nth-child(n+4){grid-column:auto}}
+  @media(max-width:560px){.guide-cards,.guide-cards.four,.guide-cards.five{grid-template-columns:1fr}}
 
   /* ===================== GUIDE PAGES ===================== */
   .guide{padding:72px 0 60px}
@@ -1000,6 +1003,7 @@ document.body.appendChild(b);setTimeout(function(){b.remove();},7000);});}}catch
       <a href="sell-before-foreclosure-auction-florida.html">Sell before the foreclosure auction</a>
       <a href="tax-deed-sale-florida.html">Behind on property taxes</a>
       <a href="inherited-house-foreclosure-florida.html">Inherited a house with a sale date</a>
+      <a href="inherited-house-back-taxes-florida.html">Inherited a house, taxes are behind</a>
       <a href="index.html">Back to the homepage</a>
       </div>
     </aside>
@@ -1058,7 +1062,7 @@ document.body.appendChild(b);setTimeout(function(){b.remove();},7000);});}}catch
       <h2>Not quite your situation?</h2>
       <p>Every auction has its own clock. Pick the guide that matches yours.</p>
     </div>
-    <div class="guide-cards">
+    <div class="guide-cards four">
       <a class="guide-card reveal" href="sell-before-foreclosure-auction-florida.html">
         <span class="tag">Mortgage foreclosure</span>
         <h3>Sell before the foreclosure auction</h3>
@@ -1075,6 +1079,12 @@ document.body.appendChild(b);setTimeout(function(){b.remove();},7000);});}}catch
         <span class="tag">Probate and inherited property</span>
         <h3>Inherited a house with a sale date</h3>
         <p>A parent's home, a mortgage nobody is paying, taxes piling up. How heirs sell a house that is still in probate before it is lost.</p>
+        <span class="more">Read the guide <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h13"/><path d="M13 6l6 6-6 6"/></svg></span>
+      </a>
+      <a class="guide-card reveal" href="inherited-house-back-taxes-florida.html">
+        <span class="tag">Inherited, taxes owed</span>
+        <h3>Inherited a house, taxes are behind</h3>
+        <p>Your parent passed and the property taxes are late. How long you have, why the bill jumped, and whether to keep the house or sell it.</p>
         <span class="more">Read the guide <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h13"/><path d="M13 6l6 6-6 6"/></svg></span>
       </a>
     </div>
@@ -1186,6 +1196,7 @@ document.body.appendChild(b);setTimeout(function(){b.remove();},7000);});}}catch
           <a href="sell-before-foreclosure-auction-florida.html">Sell before the foreclosure auction</a>
           <a href="tax-deed-sale-florida.html">Behind on property taxes</a>
           <a href="inherited-house-foreclosure-florida.html">Inherited a house with a sale date</a>
+          <a href="inherited-house-back-taxes-florida.html">Inherited a house, taxes are behind</a>
           <a href="miami-dade-broward-foreclosure-help.html">Miami-Dade and Broward help</a>
           <a href="privacy.html">Privacy policy</a>
         </div>
