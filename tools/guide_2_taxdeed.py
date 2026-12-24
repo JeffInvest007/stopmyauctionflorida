@@ -63,7 +63,7 @@ PAGE = dict(
 </div>
 
 <h2>The most common tax deed case I see: an inherited house</h2>
-<p>Mom or Dad paid the house off years ago. They passed, the tax bills kept coming in their name, and nobody in the family was sure who was supposed to pay them. Two or three years later, a certified letter arrives with an auction date. If that is your family, you are not alone and you are not too late, but there are extra steps because of the estate. I wrote a separate guide for exactly that: <a href="inherited-house-foreclosure-florida.html">inherited a house that is behind on taxes or in foreclosure</a>.</p>
+<p>Mom or Dad paid the house off years ago. They passed, the tax bills kept coming in their name, and nobody in the family was sure who was supposed to pay them. Two or three years later, a certified letter arrives with an auction date. If that is your family, you are not alone and you are not too late, but there are extra steps because of the estate. I wrote a separate guide for exactly that: <a href="inherited-house-foreclosure-florida.html">inherited a house that is behind on taxes or in foreclosure</a>. If the taxes are behind but there is no sale date yet, start with <a href="inherited-house-back-taxes-florida.html">inherited a house and the taxes are behind</a>.</p>
 
 <h2>What I need from you</h2>
 <p>The address. Whatever notice the clerk or the tax collector sent you, a photo of it is fine. Who is on the deed. Whether there is a mortgage. That is enough for me to pull the tax records, confirm the sale date and the redemption amount, and tell you honestly what a cash sale would leave in your pocket.</p>

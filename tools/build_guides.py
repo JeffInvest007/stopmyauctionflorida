@@ -15,6 +15,8 @@ def between(start, end, text=SRC):
 # ---------- pieces lifted verbatim from index.html ----------
 CSS        = between("<style>", "</style>")
 FONTS      = between('<link rel="preload" as="font"', 'inter-var.woff2" />')
+OPTOUT     = between('<!-- Owner opt-out', '</script>\n<!-- Google tag (gtag.js) -->').rsplit('\n', 1)[0]   # keeps Jeff's own visits out of GA
+PARTIAL    = between('<script src="/partial-lead.js', '"label": "index.html"});</script>')   # emails Jeff on step 1 of the form
 GTAG       = between('<!-- Google tag (gtag.js) -->', "gtag('config','G-7VK9SGKW97');</script>")
 TRACK      = between('<!-- Lead event tracking:', "</script>")
 NAV        = between('<header class="nav">', "</header>")
@@ -79,6 +81,8 @@ GUIDES = [
        card="Behind on property taxes", blurb="Tax certificate, tax deed application, clerk's sale. What each notice means and how to redeem or sell before the county auctions your home."),
   dict(slug="inherited-house-foreclosure-florida.html", tag="Probate and inherited property",
        card="Inherited a house with a sale date", blurb="A parent's home, a mortgage nobody is paying, taxes piling up. How heirs sell a house that is still in probate before it is lost."),
+  dict(slug="inherited-house-back-taxes-florida.html", tag="Inherited, taxes owed",
+       card="Inherited a house, taxes are behind", blurb="Your parent passed and the property taxes are late. How long you have, why the bill jumped, and whether to keep the house or sell it."),
   dict(slug="miami-dade-broward-foreclosure-help.html", tag="South Florida",
        card="Miami-Dade and Broward help", blurb="Where the sales happen, how to find your date, and why a buyer ten minutes away matters when the clock is short."),
 ]
@@ -147,6 +151,7 @@ def build(p):
 <link rel="canonical" href="https://stopmyauctionflorida.com/{p['slug']}" />
 <meta name="theme-color" content="#123F38" />
 
+{OPTOUT}
 {GTAG}
 
 <!-- Social preview -->
@@ -283,7 +288,7 @@ def build(p):
       <h2>Not quite your situation?</h2>
       <p>Every auction has its own clock. Pick the guide that matches yours.</p>
     </div>
-    <div class="guide-cards">
+    <div class="guide-cards four">
 {guide_cards(p['slug'])}
     </div>
   </div>
@@ -299,6 +304,7 @@ def build(p):
 {ACTIONBAR}
 
 {SCRIPTS}
+{PARTIAL.replace('"label": "index.html"', '"label": "' + p['slug'] + '"')}
 </body>
 </html>
 """
