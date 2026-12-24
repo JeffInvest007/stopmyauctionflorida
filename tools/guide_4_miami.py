@@ -31,7 +31,7 @@ PAGE = dict(
   <li><strong>Miami-Dade mortgage foreclosure sales</strong> are run by the Clerk of the Court at <strong>miamidade.realforeclose.com</strong>. The Clerk's Foreclosure Unit is downtown at 20 NW 1st Avenue.</li>
   <li><strong>Miami-Dade tax deed sales</strong> are run by the Clerk at <strong>miamidade.realtaxdeed.com</strong>.</li>
   <li><strong>Broward mortgage foreclosure sales</strong> are run by the Broward Clerk of Courts at <strong>broward.realforeclose.com</strong>.</li>
-  <li><strong>Broward tax deed sales</strong> are run by Broward County Records, Taxes and Treasury at <strong>broward.deedauction.net</strong>.</li>
+  <li><strong>Broward tax deed sales</strong> are run by Broward County Records, Taxes and Treasury at <strong>broward.realtaxdeed.com</strong>.</li>
 </ul>
 <p>Every one of those sites has a public calendar and a search. You can type in the case number from your notice, or the owner's name, or the address, and see the exact date and time your property is scheduled to be sold. If you cannot find it, text me the address and I will find it for you. No charge, no obligation, and I will tell you what I see.</p>
 <div class="callout">
@@ -81,7 +81,7 @@ PAGE = dict(
     ("Do you buy houses everywhere in Miami-Dade and Broward?",
      "Yes. Miami, Hialeah, Miami Gardens, North Miami, Opa-locka, Homestead, Little Haiti, Liberty City, Fort Lauderdale, Hollywood, Lauderhill, Lauderdale Lakes, Pompano Beach, Miramar, Pembroke Pines, Deerfield Beach, and everywhere in between. Condos and townhomes too, though association issues can add a step."),
     ("How do I find my foreclosure sale date in Miami-Dade or Broward?",
-     "Search your case number, name, or address on miamidade.realforeclose.com or broward.realforeclose.com. Tax deed sales are on miamidade.realtaxdeed.com and broward.deedauction.net. The date and time are public. If you cannot find it, text us the address and we will look."),
+     "Search your case number, name, or address on miamidade.realforeclose.com or broward.realforeclose.com. Tax deed sales are on miamidade.realtaxdeed.com and broward.realtaxdeed.com. The date and time are public. If you cannot find it, text us the address and we will look."),
     ("Can you come see the house this week?",
      "Almost always. I am based in Miami and cover both counties in person. If you would rather not have a visit, a short video walkthrough works fine for a written offer."),
     ("Where does the closing happen?",

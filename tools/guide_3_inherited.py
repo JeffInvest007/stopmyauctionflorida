@@ -93,6 +93,6 @@ PAGE = dict(
     ("One of the heirs is living in the house. Does that stop the sale?",
      "It does not stop the auction, and it does not stop a private sale either if the estate or the heirs with authority sign. We handle move-out timing as part of the contract and we treat the person living there with respect. An auction will not."),
     ("Does Stop My Auction Florida charge for the probate help?",
-     "No. We never charge fees, and we do not take a cut of anything. If an attorney is needed, their fee is a normal estate expense that is typically paid from the sale at closing. We will be upfront about that number before anyone signs."),
+     "No. We never charge you a fee. If an attorney is needed, their fee is a normal estate expense. Many attorneys want a deposit to start, and some will take the rest when the house sells. Ask for the amount in writing, and what is due on day one, before you hire anyone."),
   ],
 )
